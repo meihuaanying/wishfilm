@@ -1,0 +1,18 @@
+{
+  "action": {
+    "high_speed_shot_duration_sec": [3, 6],
+    "pose_anchor_required_per_action_beat": true,
+    "one_high_risk_physical_chain_per_shot": true,
+    "required_negative_constraints": ["肢体穿模", "动作发软", "武器消失", "武器瞬移", "多余肢体", "无故慢动作", "冻结帧凑时长"],
+    "physical_chain": ["接近", "接触", "施力", "响应", "稳定结果"]
+  },
+  "game": {
+    "camera_mode": "over_shoulder",
+    "allowed_camera_modes": ["over_shoulder", "first_person", "free"],
+    "hud_allowed": false,
+    "hud_policy": "后期叠加，关键文字不交给视频模型",
+    "cg_style_keywords": ["游戏CG质感", "实时过场可读性", "角色与武器材质统一", "游戏视角空间稳定", "动作输入与响应清晰"],
+    "forbidden_film_terms": ["希区柯克变焦", "荷兰角", "滑轨运镜", "现代电影镜头语言", "电影式手持晃动"],
+    "rule": "游戏视角段落禁止混入现代电影镜头语言；HUD按项目开关单独后期合成"
+  }
+}

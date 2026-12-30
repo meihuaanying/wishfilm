@@ -1,0 +1,27 @@
+{
+  "schema_version": "wishfilm-engines/v1",
+  "sd2_6": {
+    "access": "unconfigured",
+    "tool_name": null,
+    "status": "schema_discovery_required",
+    "dsh_behavior": "emit_request_files_only"
+  },
+  "freevideo": {
+    "access": "local_http_after_read_only_preflight",
+    "home": null,
+    "installation_record": "launcher/installation.json",
+    "endpoint_record": "agent/endpoint.json",
+    "token_record": "agent/token",
+    "preflight_script": "scripts/check_local_engines.py",
+    "high_speed_action_route": "single_shot_generate_or_image_to_video",
+    "drama_tools_for_3_to_6_second_action": false,
+    "submission_enabled": false,
+    "max_gpu_jobs": 1,
+    "token_output_forbidden": true
+  },
+  "guardrails": {
+    "plan_only_default": true,
+    "retry_limit": 1,
+    "unknown_timeout_policy": "recover_job_before_retry"
+  }
+}

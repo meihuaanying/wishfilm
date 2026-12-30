@@ -1,0 +1,6 @@
+interface:
+  display_name: "Wishfilm"
+  short_description: "把许愿拆成动作漫剧与游戏二创的可执行镜头工单"
+  default_prompt: "使用 $wishfilm 帮我完成……"
+policy:
+  allow_implicit_invocation: true
